@@ -16,5 +16,5 @@ Also shoutout to the modding discord that helped me figure things out and get th
 
 ### Found a bug or crash?
 Please report it on the [GitHub Issues page](https://github.com/Fleepn1Fan/PMSS-battle-editor-randomizer/issues)  
-###### Also note that bugs are more likely to appear considering that this are the first releases
+###### Also note that bugs are more likely to appear considering that these are still the first releases
 
